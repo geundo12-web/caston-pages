@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 00:00",
+  "generated_at": "2026-12-02 00:30",
   "app_name": "CAST:ON",
   "subtitle": "필드를 확인하고,\n캐스팅을 시작하다.\n\n날씨, 바람, 기압, 강수와 수위.\n출조 전 필요한 필드 데이터를 한눈에.",
   "spots": [
@@ -56,15 +56,15 @@
         "name": "고삼",
         "today_rate": "94.4",
         "yesterday_rate": "93.9",
-        "normal_rate": "89.5",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "89.6",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
-        "distance": 100952,
-        "duration": 5011,
-        "toll": 1800,
+        "distance": 101196,
+        "duration": 4799,
+        "toll": 2100,
         "priority": "RECOMMEND"
       }
     },
@@ -121,14 +121,14 @@
         "name": "금광",
         "today_rate": "75.5",
         "yesterday_rate": "75.4",
-        "normal_rate": "74.2",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "74.4",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 109016,
-        "duration": 4719,
+        "duration": 4655,
         "toll": 8400,
         "priority": "RECOMMEND"
       }
@@ -187,13 +187,13 @@
         "today_rate": "55.9",
         "yesterday_rate": "55.8",
         "normal_rate": "83.7",
-        "updated_at": "2026-12-02 00:00"
+        "updated_at": "2026-12-02 00:30"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 54862,
-        "duration": 3678,
+        "duration": 3503,
         "toll": 0,
         "priority": "RECOMMEND"
       }
@@ -249,10 +249,10 @@
       "water": {
         "source": "rawris",
         "name": "난정",
-        "today_rate": "68.3",
+        "today_rate": "68.5",
         "yesterday_rate": "68.4",
         "normal_rate": "80.5",
-        "updated_at": "2026-12-01 23:50"
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": false,
@@ -312,14 +312,14 @@
         "name": "예당(대흥)",
         "today_rate": "79.4",
         "yesterday_rate": "78.9",
-        "normal_rate": "78.1",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "78.3",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 139358,
-        "duration": 6072,
+        "duration": 5892,
         "toll": 10000,
         "priority": "RECOMMEND"
       }
@@ -377,14 +377,14 @@
         "name": "대야",
         "today_rate": "70.4",
         "yesterday_rate": "70.4",
-        "normal_rate": "89.2",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "89.3",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 163051,
-        "duration": 7603,
+        "duration": 7445,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -442,14 +442,14 @@
         "name": "중장",
         "today_rate": "83.3",
         "yesterday_rate": "83.3",
-        "normal_rate": "87.1",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "87.2",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 166567,
-        "duration": 7799,
+        "duration": 7637,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -505,16 +505,16 @@
       "water": {
         "source": "rawris",
         "name": "대호방조제1(내측)",
-        "today_rate": "67.7",
+        "today_rate": "67.3",
         "yesterday_rate": "67.3",
-        "normal_rate": "75.6",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "75.8",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 146937,
-        "duration": 6679,
+        "duration": 6595,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -571,15 +571,15 @@
         "source": "water_or_kr",
         "name": "충주댐",
         "storage_rate": 46.8,
-        "current_level": 128.2173,
-        "storage_amount": 1285.8749,
-        "updated_at": "202612012350"
+        "current_level": 128.2172,
+        "storage_amount": 1285.8959,
+        "updated_at": "202612020020"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 155385,
-        "duration": 7148,
+        "duration": 6889,
         "toll": 8200,
         "priority": "RECOMMEND"
       }
@@ -636,15 +636,15 @@
         "source": "water_or_kr",
         "name": "대청댐",
         "storage_rate": 60.5,
-        "current_level": 71.6261,
-        "storage_amount": 900.9759,
-        "updated_at": "202612012350"
+        "current_level": 71.6243,
+        "storage_amount": 900.8761,
+        "updated_at": "202612020020"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 194299,
-        "duration": 8149,
+        "duration": 8002,
         "toll": 8200,
         "priority": "RECOMMEND"
       }
@@ -701,17 +701,17 @@
         "source": "hrfco",
         "name": "화천댐",
         "storage_rate": "59.800",
-        "current_level": "169.330",
-        "storage_amount": "588.750",
-        "inflow": "400.000",
+        "current_level": "169.320",
+        "storage_amount": "588.510",
+        "inflow": "0.000",
         "outflow": "0.000",
-        "updated_at": "2026-12-01 23:30"
+        "updated_at": "2026-12-02 00:00"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 166458,
-        "duration": 7940,
+        "duration": 7898,
         "toll": 9600,
         "priority": "RECOMMEND"
       }
@@ -768,15 +768,15 @@
         "source": "water_or_kr",
         "name": "소양강댐",
         "storage_rate": 56.5,
-        "current_level": 178.974,
-        "storage_amount": 1638.541,
-        "updated_at": "202612012350"
+        "current_level": 178.972,
+        "storage_amount": 1638.4461,
+        "updated_at": "202612020020"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 133164,
-        "duration": 5921,
+        "duration": 5849,
         "toll": 9600,
         "priority": "RECOMMEND"
       }
@@ -837,13 +837,13 @@
         "storage_amount": "123.870",
         "inflow": "0.000",
         "outflow": "0.000",
-        "updated_at": "2026-12-01 23:30"
+        "updated_at": "2026-12-02 00:00"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 118743,
-        "duration": 5460,
+        "duration": 5401,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -901,14 +901,14 @@
         "name": "장성호",
         "today_rate": "31.5",
         "yesterday_rate": "31.3",
-        "normal_rate": "59.7",
-        "updated_at": "2026-12-01 23:50"
+        "normal_rate": "59.8",
+        "updated_at": "2026-12-02 00:20"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 298191,
-        "duration": 11871,
+        "duration": 11587,
         "toll": 13200,
         "priority": "RECOMMEND"
       }
@@ -967,13 +967,13 @@
         "today_rate": "36.1",
         "yesterday_rate": "36.1",
         "normal_rate": "68.5",
-        "updated_at": "2026-12-01 23:51"
+        "updated_at": "2026-12-02 00:21"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 332114,
-        "duration": 13687,
+        "duration": 13665,
         "toll": 17800,
         "priority": "RECOMMEND"
       }
