@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 15:30",
+  "generated_at": "2026-12-14 16:00",
   "app_name": "CAST:ON",
   "subtitle": "필드를 확인하고,\n캐스팅을 시작하다.\n\n날씨, 바람, 기압, 강수와 수위.\n출조 전 필요한 필드 데이터를 한눈에.",
   "spots": [
@@ -10,60 +10,60 @@
       "lat": 37.08,
       "lon": 127.27,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 7.4,
+        "time": "2026-12-14T16:00",
+        "temperature": 7.3,
         "precipitation": 0.0,
-        "wind_speed": 18.5,
-        "wind_direction": 61,
-        "pressure": 1025.4
+        "wind_speed": 16.6,
+        "wind_direction": 63,
+        "pressure": 1025.8
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -3.8,
+          "temperature": -5.1,
           "precipitation": 0.0,
-          "wind_speed_ms": 1.3
+          "wind_speed_ms": 1.2
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.3,
+          "temperature": 0.3,
           "precipitation": 0.0,
-          "wind_speed_ms": 2.9
+          "wind_speed_ms": 2.4
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.8,
-          "precipitation": 0.1,
-          "wind_speed_ms": 3.4
+          "temperature": -2.0,
+          "precipitation": 0.0,
+          "wind_speed_ms": 1.0
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 2.6,
-          "precipitation": 0.5,
-          "wind_speed_ms": 4.2
+          "temperature": 2.3,
+          "precipitation": 0.1,
+          "wind_speed_ms": 1.1
         }
       ],
       "water": {
         "source": "rawris",
         "name": "고삼",
-        "today_rate": "100.3",
+        "today_rate": "100.2",
         "yesterday_rate": "100.3",
         "normal_rate": "90.6",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
-        "distance": 107230,
-        "duration": 6000,
+        "distance": 107500,
+        "duration": 6182,
         "toll": 7300,
         "priority": "RECOMMEND"
       }
@@ -75,19 +75,19 @@
       "lat": 37.01,
       "lon": 127.32,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 7.5,
+        "time": "2026-12-14T16:00",
+        "temperature": 7.4,
         "precipitation": 0.0,
-        "wind_speed": 15.5,
-        "wind_direction": 62,
-        "pressure": 1025.2
+        "wind_speed": 16.7,
+        "wind_direction": 83,
+        "pressure": 1025.7
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -4.3,
+          "temperature": -5.7,
           "precipitation": 0.0,
           "wind_speed_ms": 1.1
         },
@@ -95,25 +95,25 @@
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 0.9,
+          "temperature": -0.1,
           "precipitation": 0.0,
-          "wind_speed_ms": 2.9
+          "wind_speed_ms": 2.5
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.3,
-          "precipitation": 0.1,
-          "wind_speed_ms": 3.7
+          "temperature": -2.3,
+          "precipitation": 0.0,
+          "wind_speed_ms": 1.8
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 2.1,
-          "precipitation": 0.5,
-          "wind_speed_ms": 4.3
+          "temperature": 1.7,
+          "precipitation": 0.1,
+          "wind_speed_ms": 1.0
         }
       ],
       "water": {
@@ -122,13 +122,13 @@
         "today_rate": "90.0",
         "yesterday_rate": "89.3",
         "normal_rate": "75.6",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
-        "distance": 109274,
-        "duration": 5358,
+        "distance": 109544,
+        "duration": 5444,
         "toll": 8100,
         "priority": "RECOMMEND"
       }
@@ -140,45 +140,45 @@
       "lat": 37.65,
       "lon": 126.45,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 6.7,
+        "time": "2026-12-14T16:00",
+        "temperature": 6.6,
         "precipitation": 0.0,
-        "wind_speed": 12.0,
-        "wind_direction": 57,
-        "pressure": 1026.3
+        "wind_speed": 11.3,
+        "wind_direction": 73,
+        "pressure": 1026.7
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -3.8,
+          "temperature": -4.7,
           "precipitation": 0.0,
-          "wind_speed_ms": 4.1
+          "wind_speed_ms": 3.4
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 0.8,
+          "temperature": 0.3,
           "precipitation": 0.0,
-          "wind_speed_ms": 5.4
+          "wind_speed_ms": 4.5
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.7,
-          "precipitation": 0.1,
-          "wind_speed_ms": 4.9
+          "temperature": -2.8,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.6
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 1.9,
-          "precipitation": 0.6,
-          "wind_speed_ms": 4.4
+          "temperature": 3.5,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.8
         }
       ],
       "water": {
@@ -187,13 +187,13 @@
         "today_rate": "59.6",
         "yesterday_rate": "59.5",
         "normal_rate": "84.3",
-        "updated_at": "2026-12-14 15:30"
+        "updated_at": "2026-12-14 16:00"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 54862,
-        "duration": 4241,
+        "duration": 4248,
         "toll": 0,
         "priority": "RECOMMEND"
       }
@@ -205,45 +205,45 @@
       "lat": 37.7768235,
       "lon": 126.2302932,
       "weather": {
-        "time": "2026-12-14T15:00",
+        "time": "2026-12-14T16:00",
         "temperature": 6.1,
         "precipitation": 0.0,
         "wind_speed": 25.4,
-        "wind_direction": 55,
-        "pressure": 1026.7
+        "wind_direction": 52,
+        "pressure": 1027.0
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -3.8,
+          "temperature": -4.8,
           "precipitation": 0.0,
-          "wind_speed_ms": 3.8
+          "wind_speed_ms": 3.7
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 0.9,
+          "temperature": 0.6,
           "precipitation": 0.0,
-          "wind_speed_ms": 5.9
+          "wind_speed_ms": 5.3
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.2,
+          "temperature": -3.4,
           "precipitation": 0.0,
-          "wind_speed_ms": 5.1
+          "wind_speed_ms": 4.3
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 1.8,
-          "precipitation": 0.5,
-          "wind_speed_ms": 4.1
+          "temperature": 3.1,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.5
         }
       ],
       "water": {
@@ -252,13 +252,13 @@
         "today_rate": "79.6",
         "yesterday_rate": "78.8",
         "normal_rate": "80.9",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 76806,
-        "duration": 5643,
+        "duration": 5558,
         "toll": 0,
         "priority": "RECOMMEND"
       }
@@ -270,45 +270,45 @@
       "lat": 36.682,
       "lon": 126.817,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 7.5,
+        "time": "2026-12-14T16:00",
+        "temperature": 7.6,
         "precipitation": 0.0,
-        "wind_speed": 11.9,
+        "wind_speed": 11.4,
         "wind_direction": 55,
-        "pressure": 1025.0
+        "pressure": 1025.1
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -2.7,
+          "temperature": -4.1,
           "precipitation": 0.0,
-          "wind_speed_ms": 2.9
+          "wind_speed_ms": 2.2
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.3,
+          "temperature": 0.4,
           "precipitation": 0.0,
-          "wind_speed_ms": 4.3
+          "wind_speed_ms": 3.8
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 0.8,
-          "precipitation": 0.1,
-          "wind_speed_ms": 2.9
+          "temperature": -3.2,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.1
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 1.6,
-          "precipitation": 0.8,
-          "wind_speed_ms": 3.4
+          "temperature": 1.7,
+          "precipitation": 0.1,
+          "wind_speed_ms": 2.4
         }
       ],
       "water": {
@@ -317,13 +317,13 @@
         "today_rate": "101.3",
         "yesterday_rate": "100.1",
         "normal_rate": "80.3",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 143863,
-        "duration": 7480,
+        "duration": 7508,
         "toll": 10000,
         "priority": "RECOMMEND"
       }
@@ -335,45 +335,45 @@
       "lat": 36.75,
       "lon": 126.25,
       "weather": {
-        "time": "2026-12-14T15:00",
+        "time": "2026-12-14T16:00",
         "temperature": 7.2,
         "precipitation": 0.0,
-        "wind_speed": 16.1,
-        "wind_direction": 61,
-        "pressure": 1025.3
+        "wind_speed": 13.2,
+        "wind_direction": 45,
+        "pressure": 1025.2
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -0.1,
+          "temperature": -1.2,
           "precipitation": 0.0,
-          "wind_speed_ms": 4.3
+          "wind_speed_ms": 3.8
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 2.2,
+          "temperature": 1.5,
           "precipitation": 0.0,
-          "wind_speed_ms": 6.4
+          "wind_speed_ms": 5.7
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 2.2,
-          "precipitation": 0.1,
-          "wind_speed_ms": 3.8
+          "temperature": -1.6,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.0
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 2.3,
-          "precipitation": 0.7,
-          "wind_speed_ms": 5.0
+          "temperature": 3.3,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.5
         }
       ],
       "water": {
@@ -382,13 +382,13 @@
         "today_rate": "72.4",
         "yesterday_rate": "72.4",
         "normal_rate": "90.0",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 167556,
-        "duration": 9200,
+        "duration": 9190,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -400,45 +400,45 @@
       "lat": 36.72,
       "lon": 126.23,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 7.4,
+        "time": "2026-12-14T16:00",
+        "temperature": 7.7,
         "precipitation": 0.0,
-        "wind_speed": 21.1,
-        "wind_direction": 60,
-        "pressure": 1025.2
+        "wind_speed": 18.3,
+        "wind_direction": 43,
+        "pressure": 1025.1
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -0.1,
+          "temperature": -1.2,
           "precipitation": 0.0,
-          "wind_speed_ms": 4.3
+          "wind_speed_ms": 3.8
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 2.2,
+          "temperature": 1.5,
           "precipitation": 0.0,
-          "wind_speed_ms": 6.4
+          "wind_speed_ms": 5.7
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 2.2,
-          "precipitation": 0.1,
-          "wind_speed_ms": 3.8
+          "temperature": -1.6,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.0
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 2.3,
-          "precipitation": 0.7,
-          "wind_speed_ms": 5.0
+          "temperature": 3.3,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.5
         }
       ],
       "water": {
@@ -447,13 +447,13 @@
         "today_rate": "83.7",
         "yesterday_rate": "83.9",
         "normal_rate": "86.8",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 171072,
-        "duration": 9427,
+        "duration": 9422,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -465,60 +465,60 @@
       "lat": 36.9,
       "lon": 126.45,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 7.8,
+        "time": "2026-12-14T16:00",
+        "temperature": 8.2,
         "precipitation": 0.0,
-        "wind_speed": 20.5,
-        "wind_direction": 66,
-        "pressure": 1025.3
+        "wind_speed": 15.4,
+        "wind_direction": 69,
+        "pressure": 1025.4
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -1.7,
+          "temperature": -2.8,
           "precipitation": 0.0,
-          "wind_speed_ms": 3.3
+          "wind_speed_ms": 2.8
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.6,
+          "temperature": 0.7,
           "precipitation": 0.0,
-          "wind_speed_ms": 5.3
+          "wind_speed_ms": 4.3
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.4,
-          "precipitation": 0.1,
-          "wind_speed_ms": 3.5
+          "temperature": -2.4,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.4
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 1.9,
-          "precipitation": 0.8,
-          "wind_speed_ms": 4.0
+          "temperature": 3.0,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.5
         }
       ],
       "water": {
         "source": "rawris",
         "name": "대호방조제1(내측)",
-        "today_rate": "97.5",
+        "today_rate": "98.2",
         "yesterday_rate": "97.7",
         "normal_rate": "77.1",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 151442,
-        "duration": 8114,
+        "duration": 8134,
         "toll": 7900,
         "priority": "RECOMMEND"
       }
@@ -530,60 +530,60 @@
       "lat": 37.0,
       "lon": 128.0,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 5.7,
+        "time": "2026-12-14T16:00",
+        "temperature": 5.6,
         "precipitation": 0.0,
-        "wind_speed": 15.9,
-        "wind_direction": 65,
-        "pressure": 1025.9
+        "wind_speed": 15.1,
+        "wind_direction": 62,
+        "pressure": 1026.4
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -2.8,
+          "temperature": -4.6,
           "precipitation": 0.0,
-          "wind_speed_ms": 1.1
+          "wind_speed_ms": 1.4
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.8,
+          "temperature": 0.7,
           "precipitation": 0.0,
-          "wind_speed_ms": 2.5
+          "wind_speed_ms": 2.2
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 2.7,
-          "precipitation": 0.2,
-          "wind_speed_ms": 3.5
+          "temperature": 0.4,
+          "precipitation": 0.0,
+          "wind_speed_ms": 1.4
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 3.4,
+          "temperature": 1.4,
           "precipitation": 0.2,
-          "wind_speed_ms": 4.9
+          "wind_speed_ms": 0.8
         }
       ],
       "water": {
         "source": "water_or_kr",
         "name": "충주댐",
         "storage_rate": 52,
-        "current_level": 130.6245,
-        "storage_amount": 1429.4798,
-        "updated_at": "202612141520"
+        "current_level": 130.628,
+        "storage_amount": 1429.6915,
+        "updated_at": "202612141550"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
-        "distance": 155217,
-        "duration": 7676,
+        "distance": 155385,
+        "duration": 7696,
         "toll": 8200,
         "priority": "RECOMMEND"
       }
@@ -595,19 +595,19 @@
       "lat": 36.37,
       "lon": 127.48,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 6.9,
+        "time": "2026-12-14T16:00",
+        "temperature": 7.1,
         "precipitation": 0.0,
-        "wind_speed": 13.8,
-        "wind_direction": 84,
-        "pressure": 1024.8
+        "wind_speed": 13.7,
+        "wind_direction": 90,
+        "pressure": 1025.2
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -2.6,
+          "temperature": -3.9,
           "precipitation": 0.0,
           "wind_speed_ms": 1.7
         },
@@ -615,40 +615,40 @@
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.3,
+          "temperature": 0.5,
           "precipitation": 0.0,
-          "wind_speed_ms": 2.7
+          "wind_speed_ms": 2.6
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.0,
-          "precipitation": 0.3,
-          "wind_speed_ms": 2.1
+          "temperature": -1.8,
+          "precipitation": 0.0,
+          "wind_speed_ms": 1.5
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 2.6,
-          "precipitation": 0.7,
-          "wind_speed_ms": 2.0
+          "temperature": 0.7,
+          "precipitation": 0.3,
+          "wind_speed_ms": 1.8
         }
       ],
       "water": {
         "source": "water_or_kr",
         "name": "대청댐",
-        "storage_rate": 71.1,
-        "current_level": 74.3533,
-        "storage_amount": 1059.8139,
-        "updated_at": "202612141520"
+        "storage_rate": 71.2,
+        "current_level": 74.3586,
+        "storage_amount": 1060.1374,
+        "updated_at": "202612141550"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 198180,
-        "duration": 9829,
+        "duration": 10001,
         "toll": 11600,
         "priority": "RECOMMEND"
       }
@@ -660,45 +660,45 @@
       "lat": 38.1305764,
       "lon": 127.9831513,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 1.5,
+        "time": "2026-12-14T16:00",
+        "temperature": 1.6,
         "precipitation": 0.0,
-        "wind_speed": 17.7,
+        "wind_speed": 15.6,
         "wind_direction": 52,
-        "pressure": 1028.9
+        "pressure": 1029.1
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -7.0,
+          "temperature": -9.1,
           "precipitation": 0.0,
-          "wind_speed_ms": 0.5
+          "wind_speed_ms": 0.8
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.4,
+          "temperature": 0.4,
           "precipitation": 0.0,
-          "wind_speed_ms": 1.0
+          "wind_speed_ms": 0.2
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.8,
-          "precipitation": 0.1,
-          "wind_speed_ms": 4.2
+          "temperature": -7.1,
+          "precipitation": 0.0,
+          "wind_speed_ms": 1.0
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 1.8,
-          "precipitation": 0.2,
-          "wind_speed_ms": 3.1
+          "temperature": 1.4,
+          "precipitation": 0.0,
+          "wind_speed_ms": 1.9
         }
       ],
       "water": {
@@ -707,15 +707,15 @@
         "storage_rate": "61.100",
         "current_level": "169.830",
         "storage_amount": "600.840",
-        "inflow": "415.980",
-        "outflow": "10.980",
-        "updated_at": "2026-12-14 15:00"
+        "inflow": "0.000",
+        "outflow": "0.000",
+        "updated_at": "2026-12-14 15:30"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 162395,
-        "duration": 8702,
+        "duration": 8758,
         "toll": 8100,
         "priority": "RECOMMEND"
       }
@@ -727,60 +727,60 @@
       "lat": 37.9475305,
       "lon": 127.8132009,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 2.6,
+        "time": "2026-12-14T16:00",
+        "temperature": 2.5,
         "precipitation": 0.0,
-        "wind_speed": 25.4,
-        "wind_direction": 55,
-        "pressure": 1027.9
+        "wind_speed": 23.9,
+        "wind_direction": 56,
+        "pressure": 1028.3
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -3.9,
+          "temperature": -5.6,
           "precipitation": 0.0,
-          "wind_speed_ms": 0.9
+          "wind_speed_ms": 0.8
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.7,
+          "temperature": 1.0,
           "precipitation": 0.0,
-          "wind_speed_ms": 0.6
+          "wind_speed_ms": 0.2
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 0.9,
-          "precipitation": 0.1,
-          "wind_speed_ms": 3.6
+          "temperature": -3.6,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.0
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 1.6,
-          "precipitation": 0.3,
-          "wind_speed_ms": 3.4
+          "temperature": 1.8,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.4
         }
       ],
       "water": {
         "source": "water_or_kr",
         "name": "소양강댐",
         "storage_rate": 57.1,
-        "current_level": 179.36,
-        "storage_amount": 1656.9296,
-        "updated_at": "202612141520"
+        "current_level": 179.3149,
+        "storage_amount": 1654.7731,
+        "updated_at": "202612141550"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 129101,
-        "duration": 6673,
+        "duration": 6744,
         "toll": 8100,
         "priority": "RECOMMEND"
       }
@@ -792,62 +792,62 @@
       "lat": 37.8950062,
       "lon": 127.7062228,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 4.4,
+        "time": "2026-12-14T16:00",
+        "temperature": 4.1,
         "precipitation": 0.0,
-        "wind_speed": 21.4,
-        "wind_direction": 48,
-        "pressure": 1027.8
+        "wind_speed": 19.4,
+        "wind_direction": 50,
+        "pressure": 1028.2
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": -3.1,
+          "temperature": -4.6,
           "precipitation": 0.0,
-          "wind_speed_ms": 0.6
+          "wind_speed_ms": 0.3
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 3.6,
+          "temperature": 2.7,
           "precipitation": 0.0,
-          "wind_speed_ms": 1.6
+          "wind_speed_ms": 1.2
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 2.2,
+          "temperature": -2.6,
           "precipitation": 0.0,
-          "wind_speed_ms": 3.8
+          "wind_speed_ms": 2.1
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 3.0,
-          "precipitation": 0.3,
-          "wind_speed_ms": 3.9
+          "temperature": 3.4,
+          "precipitation": 0.0,
+          "wind_speed_ms": 2.2
         }
       ],
       "water": {
         "source": "hrfco",
         "name": "춘천댐",
-        "storage_rate": "79.700",
-        "current_level": "102.630",
-        "storage_amount": "134.040",
-        "inflow": "231.670",
+        "storage_rate": "79.600",
+        "current_level": "102.620",
+        "storage_amount": "133.910",
+        "inflow": "0.000",
         "outflow": "0.000",
-        "updated_at": "2026-12-14 15:00"
+        "updated_at": "2026-12-14 15:30"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 114680,
-        "duration": 6448,
+        "duration": 6508,
         "toll": 6400,
         "priority": "RECOMMEND"
       }
@@ -859,45 +859,45 @@
       "lat": 35.4077688,
       "lon": 126.8424232,
       "weather": {
-        "time": "2026-12-14T15:00",
-        "temperature": 8.1,
-        "precipitation": 0.1,
+        "time": "2026-12-14T16:00",
+        "temperature": 7.6,
+        "precipitation": 0.2,
         "wind_speed": 11.6,
-        "wind_direction": 64,
-        "pressure": 1023.1
+        "wind_direction": 74,
+        "pressure": 1023.5
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": 0.2,
+          "temperature": -2.5,
           "precipitation": 0.0,
-          "wind_speed_ms": 3.7
+          "wind_speed_ms": 3.8
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 1.9,
+          "temperature": 1.3,
           "precipitation": 0.0,
-          "wind_speed_ms": 4.3
+          "wind_speed_ms": 4.4
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 0.4,
-          "precipitation": 0.1,
-          "wind_speed_ms": 2.9
+          "temperature": -0.3,
+          "precipitation": 0.0,
+          "wind_speed_ms": 3.3
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 2.3,
-          "precipitation": 0.2,
-          "wind_speed_ms": 2.0
+          "temperature": 2.2,
+          "precipitation": 0.0,
+          "wind_speed_ms": 4.3
         }
       ],
       "water": {
@@ -906,13 +906,13 @@
         "today_rate": "42.6",
         "yesterday_rate": "42.2",
         "normal_rate": "60.5",
-        "updated_at": "2026-12-14 15:20"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 313310,
-        "duration": 13887,
+        "duration": 13826,
         "toll": 17300,
         "priority": "RECOMMEND"
       }
@@ -924,45 +924,45 @@
       "lat": 35.1746319,
       "lon": 126.3837359,
       "weather": {
-        "time": "2026-12-14T15:00",
+        "time": "2026-12-14T16:00",
         "temperature": 8.3,
         "precipitation": 0.1,
-        "wind_speed": 12.4,
-        "wind_direction": 30,
-        "pressure": 1023.0
+        "wind_speed": 10.2,
+        "wind_direction": 18,
+        "pressure": 1023.4
       },
       "weekend_weather": [
         {
           "label": "토 오전",
           "date": "12/19",
           "hour": 7,
-          "temperature": 1.6,
+          "temperature": -0.8,
           "precipitation": 0.0,
-          "wind_speed_ms": 5.5
+          "wind_speed_ms": 5.7
         },
         {
           "label": "토 오후",
           "date": "12/19",
           "hour": 13,
-          "temperature": 2.6,
+          "temperature": 1.7,
           "precipitation": 0.0,
-          "wind_speed_ms": 6.0
+          "wind_speed_ms": 5.8
         },
         {
           "label": "일 오전",
           "date": "12/20",
           "hour": 7,
-          "temperature": 1.5,
-          "precipitation": 0.1,
-          "wind_speed_ms": 4.5
+          "temperature": -0.5,
+          "precipitation": 0.0,
+          "wind_speed_ms": 4.8
         },
         {
           "label": "일 오후",
           "date": "12/20",
           "hour": 13,
-          "temperature": 4.6,
+          "temperature": 4.0,
           "precipitation": 0.0,
-          "wind_speed_ms": 3.5
+          "wind_speed_ms": 5.8
         }
       ],
       "water": {
@@ -971,13 +971,13 @@
         "today_rate": "41.4",
         "yesterday_rate": "41.1",
         "normal_rate": "67.8",
-        "updated_at": "2026-12-14 15:21"
+        "updated_at": "2026-12-14 15:50"
       },
       "route": {
         "success": true,
         "start_name": "고양시 덕양구 관산동 기준",
         "distance": 332114,
-        "duration": 14968,
+        "duration": 14926,
         "toll": 17800,
         "priority": "RECOMMEND"
       }
